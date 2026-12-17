@@ -1,0 +1,1257 @@
+{
+  "schema": "atlas_google_ux_fails_index/v1",
+  "append_only": true,
+  "log_path": "[REDACTED_PATH]",
+  "log_sha256": "f6f81307e8c40b7b319e1c13882302412149e733b50ca8aadb70bdbdd8c51fcf",
+  "primary_conversation_id": "7cf9bc65-fd9c-4213-bade-f4d7519e3632",
+  "total_unique_brain_transcripts_checked": 4281,
+  "transcripts_scanned_count": 95,
+  "next_episode_number": 31,
+  "episodes_count": 30,
+  "scanned_transcripts": [
+    {
+      "uuid": "d95fb124-ad65-412f-a8c1-149a0aae536a",
+      "path": "[REDACTED_PATH]",
+      "created_at": "2026-11-15T04:46:24Z",
+      "bytes": 36515,
+      "lines": 13,
+      "sha256": "79d460f370610c0514381dfc7960df1fb5dcd5cc5f55b582779b6e4be9a9aea7"
+    },
+    {
+      "uuid": "6d3ea243-f46f-4ad7-842e-84ddb6060dc6",
+      "path": "[REDACTED_PATH]",
+      "created_at": "2026-11-16T20:22:56Z",
+      "bytes": 3258129,
+      "lines": 1056,
+      "sha256": "b57a3ecc62db8b47d0919dcca8687f1f9bd3c5b3de566d8cd36e61ca65092a23"
+    },
+    {
+      "uuid": "71466e15-cbbb-42cf-929c-fab4b1990661",
+      "path": "[REDACTED_PATH]",
+      "created_at": "2026-11-17T22:16:50Z",
+      "bytes": 1091930,
+      "lines": 159,
+      "sha256": "73fa527540eebd47f01830247b2bf3fd1a0bf4068fc1b9fdb30147f3046950a0"
+    },
+    {
+      "uuid": "88f75a08-5e34-4e73-996d-ec276d49c04c",
+      "path": "[REDACTED_PATH]",
+      "created_at": "2026-11-19T03:25:06Z",
+      "bytes": 523223,
+      "lines": 82,
+      "sha256": "81aef00843d2b0744048ded16fb2f48e29425ef5681d3447df9ed8fae68e3bb2"
+    },
+    {
+      "uuid": "5ec6da60-fa6c-4e39-bc03-ce114475ed4b",
+      "path": "[REDACTED_PATH]",
+      "created_at": "2026-11-20T05:48:16Z",
+      "bytes": 12631858,
+      "lines": 2591,
+      "sha256": "fd7bf85b52db7eec630ad8ed73ada098161ccf5232c913c104025be267997657"
+    },
+    {
+      "uuid": "0d3adf10-aade-4ed7-8c2a-c8f6b50a7329",
+      "path": "[REDACTED_PATH]",
+      "created_at": "2026-11-21T02:19:31Z",
+      "bytes": 1358027,
+      "lines": 564,
+      "sha256": "fca70a5df762006f891ce31015cdc51c3b40b9ac28634838dbd174f44a4674f8"
+    },
+    {
+      "uuid": "ea5fd870-c5c2-4c5e-be7e-2e6d00d6198f",
+      "path": "[REDACTED_PATH]",
+      "created_at": "2026-11-21T15:46:14Z",
+      "bytes": 5127701,
+      "lines": 1513,
+      "sha256": "bb7fe4c73b4f73eda70ee5706b35259df267cfe5711ad68fba1419a03ae1e8a1"
+    },
+    {
+      "uuid": "36ea200f-ee44-4fc0-beb5-58c75b1e617f",
+      "path": "[REDACTED_PATH]",
+      "created_at": "2026-11-22T16:20:12Z",
+      "bytes": 1344180,
+      "lines": 479,
+      "sha256": "e9503b052fcdddf2ec385c19dd78022e9be4882bd56dad1e107dab9d65eb2187"
+    },
+    {
+      "uuid": "afc8887f-7c4f-467b-9f90-bdea0425a9f9",
+      "path": "[REDACTED_PATH]",
+      "created_at": "2026-11-22T16:58:27Z",
+      "bytes": 1453801,
+      "lines": 382,
+      "sha256": "2d49061a0eab579667b53600c201bc8ab5458f22674aa36a7b13fe169e2f404a"
+    },
+    {
+      "uuid": "98c8f609-90f0-496a-a52c-86cdbc44ddd3",
+      "path": "[REDACTED_PATH]",
+      "created_at": "2026-11-23T07:47:06Z",
+      "bytes": 3622552,
+      "lines": 1334,
+      "sha256": "087aebd6344acc4f769c5888394ebd4f18c3ad0a04fdd51914ebc97e9dbe4ce5"
+    },
+    {
+      "uuid": "401424a9-a5c3-4ecc-8d8a-d14968441590",
+      "path": "[REDACTED_PATH]",
+      "created_at": "2026-11-24T01:57:29Z",
+      "bytes": 6824035,
+      "lines": 2012,
+      "sha256": "6ddcd1f41c2d74e27b8f435a31b7a8a1a22a4956726c8135df59dbe9bd2126f6"
+    },
+    {
+      "uuid": "09edf904-0090-4346-b541-cd324cb70bc8",
+      "path": "[REDACTED_PATH]",
+      "created_at": "2026-11-24T08:39:22Z",
+      "bytes": 9825701,
+      "lines": 2763,
+      "sha256": "18cccd4cbe7c7669b37296f74c3bbc04e4ca1906b54d9f25825cc5fe5b1c9c88"
+    },
+    {
+      "uuid": "0454a315-f575-4049-88d3-c07638002f49",
+      "path": "[REDACTED_PATH]",
+      "created_at": "2026-11-24T12:16:15Z",
+      "bytes": 7014796,
+      "lines": 2340,
+      "sha256": "374a44ed9a119e66e589ddbc544bc3cef21232eb5b8f22027fd15cd07f792ed1"
+    },
+    {
+      "uuid": "e0118de5-700e-44ec-b000-c0aac35ae061",
+      "path": "[REDACTED_PATH]",
+      "created_at": "2026-11-25T15:14:33Z",
+      "bytes": 5450653,
+      "lines": 1150,
+      "sha256": "340ce4ba19ecd8f9e55cd2207c87b1d2c911701a5b082c1c2bcfdceac8655611"
+    },
+    {
+      "uuid": "e6008ceb-385b-4574-b646-80b211f8c4b4",
+      "path": "[REDACTED_PATH]",
+      "created_at": "2026-11-25T15:50:48Z",
+      "bytes": 28211470,
+      "lines": 6957,
+      "sha256": "5f62ce476169b54b1837615c06ff4e86e36df4e1d6a5036c9fa78237a5983e53"
+    },
+    {
+      "uuid": "b75d7135-69c7-4df0-b5aa-eb28fd9ccecc",
+      "path": "[REDACTED_PATH]",
+      "created_at": "2026-11-25T19:09:46Z",
+      "bytes": 1785404,
+      "lines": 691,
+      "sha256": "86315ca7a9834a021f0ca07450da75aadee66a021c2895c8b3e246dea9c2ddb9"
+    },
+    {
+      "uuid": "1d94f7b2-ea56-45eb-851a-7e43f856261f",
+      "path": "[REDACTED_PATH]",
+      "created_at": "2026-11-25T22:15:12Z",
+      "bytes": 7795869,
+      "lines": 2036,
+      "sha256": "1b7c89962f4ba511d60c7d794fb067a62e17a71abc351b698d8e8e9e4492989b"
+    },
+    {
+      "uuid": "ea6e69bd-d162-424d-8ccb-02982f8302c2",
+      "path": "[REDACTED_PATH]",
+      "created_at": "2026-11-25T22:45:25Z",
+      "bytes": 6314980,
+      "lines": 1602,
+      "sha256": "1e575be1c70f0795b5f9792f0e7d815085baf184a61db4f2c82cc808f01dcbab"
+    },
+    {
+      "uuid": "94abc3a6-7910-42d5-b1b4-aeb74f21153a",
+      "path": "[REDACTED_PATH]",
+      "created_at": "2026-11-26T03:21:19Z",
+      "bytes": 3719649,
+      "lines": 2382,
+      "sha256": "066ced285c4fec4d2dfc2c14c2392006148ef837a7a3497b3a8b83727631bfa0"
+    },
+    {
+      "uuid": "0b7c9d1f-5468-4186-8b86-cb123988969b",
+      "path": "[REDACTED_PATH]",
+      "created_at": "2026-11-26T04:17:36Z",
+      "bytes": 9079817,
+      "lines": 2844,
+      "sha256": "5381a92918f3a8842d8a5d87a7a4c8a7a8a088f3685393d0864b766baa351901"
+    },
+    {
+      "uuid": "b84af617-7687-43ff-8574-e1a2bd637042",
+      "path": "[REDACTED_PATH]",
+      "created_at": "2026-11-26T05:14:18Z",
+      "bytes": 2184460,
+      "lines": 322,
+      "sha256": "1682f81a78e84454ab338263f6ec6215a33e75e4f65607c2dae6125c496d6cf0"
+    },
+    {
+      "uuid": "1b264a44-f5b8-4eaa-b34d-d7f60de14bf5",
+      "path": "[REDACTED_PATH]",
+      "created_at": "2026-11-26T06:50:12Z",
+      "bytes": 1045783,
+      "lines": 259,
+      "sha256": "acd25dab46f90831bfe282784bb9dfb929a89e8b0692033a6df1237d384185ac"
+    },
+    {
+      "uuid": "2cdf8431-188d-4e40-bdf5-80efb530bb4b",
+      "path": "[REDACTED_PATH]",
+      "created_at": "2026-11-26T07:49:14Z",
+      "bytes": 10615199,
+      "lines": 2713,
+      "sha256": "1334790c975d723b340e1483ba918d3ebbb385dd448efacedb0ab158eb2e512f"
+    },
+    {
+      "uuid": "35a6bfb4-6e16-4cd3-aeb1-bcb64123708a",
+      "path": "[REDACTED_PATH]",
+      "created_at": "2026-11-26T08:01:44Z",
+      "bytes": 4731996,
+      "lines": 1341,
+      "sha256": "350b5f12e408ddd716b348c833f5166be07a13b953372cd7ba36d9e407268099"
+    },
+    {
+      "uuid": "99693d92-214f-4a72-aa5c-db0d284f32ee",
+      "path": "[REDACTED_PATH]",
+      "created_at": "2026-11-26T18:13:43Z",
+      "bytes": 1084112,
+      "lines": 213,
+      "sha256": "dda99abc8fde3bd5ab07a7e3cdf71666f192724a301a689f5fd30bb6cd5f3bdb"
+    },
+    {
+      "uuid": "fcc934cf-4344-4e43-976c-905d7a30343b",
+      "path": "[REDACTED_PATH]",
+      "created_at": "2026-11-26T18:44:59Z",
+      "bytes": 3976163,
+      "lines": 1073,
+      "sha256": "70e47bc81661baa1027c9f5fc8809e2b48baae1776479968b36959e9ab45fdba"
+    },
+    {
+      "uuid": "62f877c3-6eb9-455e-a732-7d05229a36c4",
+      "path": "[REDACTED_PATH]",
+      "created_at": "2026-11-26T19:34:52Z",
+      "bytes": 639947,
+      "lines": 293,
+      "sha256": "4e7c195ee321792a414fbce6ab39cb42a30bd81de1a757209e98f3c6d1d2ae7b"
+    },
+    {
+      "uuid": "15b1bf39-31fd-4288-8417-073d3b92ab18",
+      "path": "[REDACTED_PATH]",
+      "created_at": "2026-11-26T21:36:45Z",
+      "bytes": 8312087,
+      "lines": 2308,
+      "sha256": "2b24cd80afc20709392a2adf70f357a8b89b4e16cad5f766639b1f7eb6a5692b"
+    },
+    {
+      "uuid": "b713835b-6a61-4f26-86f1-ca585c85ffa7",
+      "path": "[REDACTED_PATH]",
+      "created_at": "2026-11-26T21:43:01Z",
+      "bytes": 682286,
+      "lines": 229,
+      "sha256": "8399bbb649d5398a1b662628a1e7fa3a2e5979285b347b20050a90eb7d17ae1a"
+    },
+    {
+      "uuid": "c4e9c4ae-8b5b-4e7b-96da-eb450a785118",
+      "path": "[REDACTED_PATH]",
+      "created_at": "2026-11-26T21:45:03Z",
+      "bytes": 943989,
+      "lines": 265,
+      "sha256": "75d810ad9b255dd734d657c3afe8ebfd3f82320cc4beac350c60beb8fdc10f42"
+    },
+    {
+      "uuid": "55433af2-88eb-4ab2-b2cc-38ed1fa7e2c4",
+      "path": "[REDACTED_PATH]",
+      "created_at": "2026-11-26T21:45:22Z",
+      "bytes": 681949,
+      "lines": 223,
+      "sha256": "45954d3f4a4a6ec3210378d83f366a50de559e575a4392a348146cf4505d3253"
+    },
+    {
+      "uuid": "d6a68869-5666-4697-9bc2-c489775fa9cb",
+      "path": "[REDACTED_PATH]",
+      "created_at": "2026-11-26T22:51:13Z",
+      "bytes": 3156531,
+      "lines": 1651,
+      "sha256": "db7784532e700ff488ea50ded96ba24b36fe8bc855809214c5e6a21583528e5c"
+    },
+    {
+      "uuid": "6de643c2-b55a-410e-9874-303efaa4dc7b",
+      "path": "[REDACTED_PATH]",
+      "created_at": "2026-11-26T22:52:09Z",
+      "bytes": 2183066,
+      "lines": 844,
+      "sha256": "72cd586998abc02842deb025ada87469c5d1370d713d4db22ccc0bbb461c946b"
+    },
+    {
+      "uuid": "92868804-f759-4f1a-b7bf-3666b5e02149",
+      "path": "[REDACTED_PATH]",
+      "created_at": "2026-11-26T23:51:58Z",
+      "bytes": 4403894,
+      "lines": 1278,
+      "sha256": "1869d6b271045fabcdf70e2c938b4cede7a3f423b67157eb11237fad9ff5f798"
+    },
+    {
+      "uuid": "a7a7f7d0-af16-46a2-bb7e-696f492cd263",
+      "path": "[REDACTED_PATH]",
+      "created_at": "2026-11-27T01:30:38Z",
+      "bytes": 2626172,
+      "lines": 805,
+      "sha256": "d049a35d1b884b8818e940b93381155a72b7d3ed3352f9268c46e738ae35429c"
+    },
+    {
+      "uuid": "e21116f3-5f3f-48e1-867b-d8030b96d9bd",
+      "path": "[REDACTED_PATH]",
+      "created_at": "2026-11-27T01:57:04Z",
+      "bytes": 1109920,
+      "lines": 304,
+      "sha256": "5d61626c3edce7c44f9dce828f5167032c9e2ab5fa89ab225213d0379a9887f8"
+    },
+    {
+      "uuid": "c60ba4fb-cfff-4758-89ca-5afd6a53159a",
+      "path": "[REDACTED_PATH]",
+      "created_at": "2026-11-27T02:41:39Z",
+      "bytes": 2368896,
+      "lines": 635,
+      "sha256": "65645aea329599fb1f8dcd0ce9d7aad654c0246a2513f34b0ee2ab0138ee52eb"
+    },
+    {
+      "uuid": "3be8525c-3912-4333-8ae9-ea222b7c54c1",
+      "path": "[REDACTED_PATH]",
+      "created_at": "2026-11-27T08:13:22Z",
+      "bytes": 4767047,
+      "lines": 3424,
+      "sha256": "402d80181f1c872756fc3b66a8e3981e7a936738857f492d7985548e6de69083"
+    },
+    {
+      "uuid": "4beb2358-8f13-4973-a68a-0207eaeb53a6",
+      "path": "[REDACTED_PATH]",
+      "created_at": "2026-11-27T08:13:22Z",
+      "bytes": 1096097,
+      "lines": 436,
+      "sha256": "b55bde7e79414ea4485025a17f2bb6e840c32c552632e2c7d217dc4b86aa18d7"
+    },
+    {
+      "uuid": "17c742ab-cf43-483b-9235-b00db6318dcf",
+      "path": "[REDACTED_PATH]",
+      "created_at": "2026-11-27T09:44:59Z",
+      "bytes": 2362833,
+      "lines": 1409,
+      "sha256": "81e1ff0c5336f8616a8b20111f06ea615bddf32ce87ba355aae51a2701d901cc"
+    },
+    {
+      "uuid": "9d5413e5-45b7-44f7-b57e-d9a8eec287a3",
+      "path": "[REDACTED_PATH]",
+      "created_at": "2026-11-27T10:30:16Z",
+      "bytes": 5285525,
+      "lines": 1374,
+      "sha256": "b345b0bf4e6988a068469df5bd6808f3dcab44de3d628d711ef92f28f9096bb4"
+    },
+    {
+      "uuid": "c265b68f-4600-414f-9b40-2706cacc6c4d",
+      "path": "[REDACTED_PATH]",
+      "created_at": "2026-11-27T10:47:03Z",
+      "bytes": 1184219,
+      "lines": 367,
+      "sha256": "a2d8febed10d3120ed6e4f1d3deec401d01928b07341b7d9e1b0c88d6f0d90dd"
+    },
+    {
+      "uuid": "35fe80de-94b0-4dd5-9ada-baea3152800b",
+      "path": "[REDACTED_PATH]",
+      "created_at": "2026-11-27T11:41:21Z",
+      "bytes": 2031824,
+      "lines": 604,
+      "sha256": "eb8e70b845a3750bf823c8084ec68e28838c5d92f21198861d85271c226398b1"
+    },
+    {
+      "uuid": "cf938495-50fb-4d67-af87-bea88a877f92",
+      "path": "[REDACTED_PATH]",
+      "created_at": "2026-11-27T12:55:48Z",
+      "bytes": 9383714,
+      "lines": 2285,
+      "sha256": "c35029c74dad67d287c88e2045c831af1a90e06f8454b3359d65fca27406a8b4"
+    },
+    {
+      "uuid": "16df4460-93d4-4f0d-8bec-c0c0d2cd18ba",
+      "path": "[REDACTED_PATH]",
+      "created_at": "2026-11-27T14:23:34Z",
+      "bytes": 400510,
+      "lines": 76,
+      "sha256": "9675c2cf0783538f52629a7eca00754e7a33d01c5d8bced481cb0f870bb7aa0d"
+    },
+    {
+      "uuid": "2e73f134-eec5-490e-bb6f-605cfe8354dd",
+      "path": "[REDACTED_PATH]",
+      "created_at": "2026-11-27T15:29:35Z",
+      "bytes": 4374270,
+      "lines": 1264,
+      "sha256": "e13460bf2bcc5530fa17758ed5fc92c3b03617333e820ca574f053f4748719c5"
+    },
+    {
+      "uuid": "b547216e-342a-4f89-92e2-1df62627b229",
+      "path": "[REDACTED_PATH]",
+      "created_at": "2026-11-27T20:18:59Z",
+      "bytes": 953250,
+      "lines": 161,
+      "sha256": "52652d941ae1db769df7e320e6682ceee9e9cc75bb50a48db9227306c48431a4"
+    },
+    {
+      "uuid": "16779ecd-6acb-4e44-9a42-904f3241b50e",
+      "path": "[REDACTED_PATH]",
+      "created_at": "2026-11-28T00:06:07Z",
+      "bytes": 756996,
+      "lines": 197,
+      "sha256": "39bc0d50c17297b1e3f9c5597e8e5f8784be6175307aed025fcdb2868f1d8f40"
+    },
+    {
+      "uuid": "1c875c04-8b7c-455a-941c-dd78acb5b177",
+      "path": "[REDACTED_PATH]",
+      "created_at": "2026-11-28T00:07:30Z",
+      "bytes": 168200,
+      "lines": 101,
+      "sha256": "41d3c2f82cbace1f08dfb58cc4bad905a7fdfb69f29edb0476047d58efd470d6"
+    },
+    {
+      "uuid": "a5d442fb-2159-4fa0-addc-b969f51742df",
+      "path": "[REDACTED_PATH]",
+      "created_at": "2026-11-28T00:38:18Z",
+      "bytes": 4288310,
+      "lines": 1373,
+      "sha256": "8906cf3219640c103e4f2ecf7f9a8f73f92ed4350aa954664f9e6ff0b754265e"
+    },
+    {
+      "uuid": "b3fd3441-3cd8-408d-a310-8e7d89b88dfe",
+      "path": "[REDACTED_PATH]",
+      "created_at": "2026-11-28T04:19:37Z",
+      "bytes": 1020795,
+      "lines": 423,
+      "sha256": "d5a45f326968fcbbf0b3dab6643f44076586d92a1a7a785089d19bf36515b294"
+    },
+    {
+      "uuid": "2e9bf433-6845-4af6-a4a8-da463d061883",
+      "path": "[REDACTED_PATH]",
+      "created_at": "2026-11-28T15:48:53Z",
+      "bytes": 20348539,
+      "lines": 8571,
+      "sha256": "aa9d1639ad83092e2bdd6159f1255284a5890c51cf1680e07e1117d42e8d012e"
+    },
+    {
+      "uuid": "bebed39e-baed-4864-af27-cc8c2c048124",
+      "path": "[REDACTED_PATH]",
+      "created_at": "2026-11-28T15:49:41Z",
+      "bytes": 9825495,
+      "lines": 3245,
+      "sha256": "18368d6a2b2ef0d6fa56e6402d3810fe29175ef107b19f2d337ae81e4be106a1"
+    },
+    {
+      "uuid": "8a91fe04-340e-41e4-8c04-8013983eb915",
+      "path": "[REDACTED_PATH]",
+      "created_at": "2026-11-28T15:50:39Z",
+      "bytes": 5572414,
+      "lines": 1945,
+      "sha256": "f8f679887561ea6ca0270f110222255d8191d4c873bd8fad412386dfda987662"
+    },
+    {
+      "uuid": "33397283-0bb8-40fe-a978-b2b1ad1beb24",
+      "path": "[REDACTED_PATH]",
+      "created_at": "2026-11-28T16:02:07Z",
+      "bytes": 9205593,
+      "lines": 3987,
+      "sha256": "b695ba0f2adda50d3c137c2646270ca8fdf6714198353e73f22fa0559a6ea4bc"
+    },
+    {
+      "uuid": "f758543d-529d-4415-8a94-5b61164b7e4e",
+      "path": "[REDACTED_PATH]",
+      "created_at": "2026-11-28T16:05:50Z",
+      "bytes": 7535151,
+      "lines": 2331,
+      "sha256": "a0436a696a76d3107039b9fc1e7e130767cb74db1e96bce806d3d61484d7625d"
+    },
+    {
+      "uuid": "4b8e9d45-6cd5-4175-87a2-24bef85d1d6e",
+      "path": "[REDACTED_PATH]",
+      "created_at": "2026-11-28T16:18:01Z",
+      "bytes": 11116021,
+      "lines": 3609,
+      "sha256": "abb1f953930d00df201bdbf89b3f40a47e071a6d011819f7f419071bf06093dd"
+    },
+    {
+      "uuid": "6ed4bffe-485d-4d98-8e79-9eb3becee085",
+      "path": "[REDACTED_PATH]",
+      "created_at": "2026-11-28T17:49:26Z",
+      "bytes": 21345948,
+      "lines": 6291,
+      "sha256": "faf5c5ad2fa3454d62d9cb4c708d1f929887ad2706d18576869ba8116a2746ed"
+    },
+    {
+      "uuid": "abe1a0a0-5c5c-4cb3-a947-c792ae8463ab",
+      "path": "[REDACTED_PATH]",
+      "created_at": "2026-11-28T19:18:08Z",
+      "bytes": 1058246,
+      "lines": 444,
+      "sha256": "24bb21d86c5be1a8fd7b733b952c8acc899155c6ef7e532c3cb65d77a5d49edc"
+    },
+    {
+      "uuid": "3bc98595-9c8f-4648-b069-96fe19ef222c",
+      "path": "[REDACTED_PATH]",
+      "created_at": "2026-11-29T16:46:34Z",
+      "bytes": 18237253,
+      "lines": 4200,
+      "sha256": "3cc16a2cc636a8a83bdc680e2fb68850d527e1a363a0bc788bb578c0ab5acc0f"
+    },
+    {
+      "uuid": "040f71f3-3560-4c6f-89c9-72c880164ecc",
+      "path": "[REDACTED_PATH]",
+      "created_at": "2026-11-30T01:09:46Z",
+      "bytes": 2708912,
+      "lines": 1067,
+      "sha256": "004a90cc129fb78c837cc37dd42aac816819fc63d18426d9908a8f595c3c5e5f"
+    },
+    {
+      "uuid": "667ea0eb-5829-419c-b31c-7bf6d385297c",
+      "path": "[REDACTED_PATH]",
+      "created_at": "2026-11-30T05:35:27Z",
+      "bytes": 1996725,
+      "lines": 585,
+      "sha256": "fef52915be6a93558cfba54ffee53e4e758d9e0e0cab7e58bcfdccb3df45d0f4"
+    },
+    {
+      "uuid": "664ce4ae-3fc5-464a-bdbe-c719d0c412b5",
+      "path": "[REDACTED_PATH]",
+      "created_at": "2026-11-30T08:58:22Z",
+      "bytes": 42544919,
+      "lines": 17470,
+      "sha256": "af9f2c3bf313879413536c0909e27131c48d9aa4a7d39a06197a3fcae01282f4"
+    },
+    {
+      "uuid": "bccfce5b-28f9-4bde-abcc-fdaaec1e3d8f",
+      "path": "[REDACTED_PATH]",
+      "created_at": "2026-12-04T03:59:15Z",
+      "bytes": 5375201,
+      "lines": 1454,
+      "sha256": "666795113efa6cf0e819d354be6cea4b9ca16ed2a21c13a5a959afb4315ca44a"
+    },
+    {
+      "uuid": "4fd8370b-0379-4378-82a7-a119fcf9a501",
+      "path": "[REDACTED_PATH]",
+      "created_at": "2026-12-05T08:18:07Z",
+      "bytes": 3800625,
+      "lines": 1315,
+      "sha256": "167e255b879fbf66d954eaa1fc64847dc1ded5ec82f647fb8543dd198e49b7bb"
+    },
+    {
+      "uuid": "901f6bd8-c617-42b1-b4de-4e478eff2110",
+      "path": "[REDACTED_PATH]",
+      "created_at": "2026-12-05T08:19:13Z",
+      "bytes": 13308570,
+      "lines": 5100,
+      "sha256": "e990e91e9ae9124f2a3594704b0c3685fed7b8e895f1526d344f4bd1d7e41bac"
+    },
+    {
+      "uuid": "7b0a006c-32cd-4123-8031-876ea78b648f",
+      "path": "[REDACTED_PATH]",
+      "created_at": "2026-12-05T18:26:59Z",
+      "bytes": 9882137,
+      "lines": 3079,
+      "sha256": "d07fa06ce7f4d786b040f3060bb7a9aeac4042a329ff047f0ce0af36cc30c7b3"
+    },
+    {
+      "uuid": "5fc1394d-ed84-4472-99a0-e5b5a5fa47fb",
+      "path": "[REDACTED_PATH]",
+      "created_at": "2026-12-06T07:44:09Z",
+      "bytes": 52717070,
+      "lines": 20382,
+      "sha256": "c8ec1c1e1d1c29dc25d448a973f1d5ce5ebd1a80575de01e0d18918976ea3ce2"
+    },
+    {
+      "uuid": "33b6ddde-d6cd-46dd-9725-5f7d7bac67b8",
+      "path": "[REDACTED_PATH]",
+      "created_at": "2026-12-07T10:48:20Z",
+      "bytes": 11844,
+      "lines": 5,
+      "sha256": "86a2a6f2e2df9c661b232b8042692982a0723e1a8e5533b23e437e262d4cd582"
+    },
+    {
+      "uuid": "7d223895-9188-430d-b77f-562ca5bc1552",
+      "path": "[REDACTED_PATH]",
+      "created_at": "2026-12-09T22:14:15Z",
+      "bytes": 2009345,
+      "lines": 246,
+      "sha256": "5268bb37bb1c45e130fff65d325e3289f5ab7bb3cdc8758184a54808b53aa0db"
+    },
+    {
+      "uuid": "806f9802-beba-4bc0-961c-14eac6cf4921",
+      "path": "[REDACTED_PATH]",
+      "created_at": "2026-12-09T22:14:15Z",
+      "bytes": 2011561,
+      "lines": 207,
+      "sha256": "8f82ba5f9129b1cca9125a636b2d7f4b64a9dbf5b8116e66c01dce67beec9e55"
+    },
+    {
+      "uuid": "a537dee8-c0ad-4fc0-9c96-2c66aa44aaaf",
+      "path": "[REDACTED_PATH]",
+      "created_at": "2026-12-09T22:14:15Z",
+      "bytes": 1080160,
+      "lines": 157,
+      "sha256": "469600661e836be4e6b6f3744654712e552f4c312b894bff5d29859257e5df06"
+    },
+    {
+      "uuid": "ab73bdb9-2c92-4268-9f8d-6e9dd87da06d",
+      "path": "[REDACTED_PATH]",
+      "created_at": "2026-12-09T22:14:15Z",
+      "bytes": 1774569,
+      "lines": 206,
+      "sha256": "93fafc41a35ef4bb7e3569570543595ea54d239455dc25b631b83ced5c2c2144"
+    },
+    {
+      "uuid": "6a004107-e4f3-4365-abd2-65564722dd91",
+      "path": "[REDACTED_PATH]",
+      "created_at": "2026-12-09T22:46:51Z",
+      "bytes": 992010,
+      "lines": 60,
+      "sha256": "b3e807bf01a5bda280e17b731f92cdebf661b10f4f32a32a150262875b23578c"
+    },
+    {
+      "uuid": "495a91e2-96aa-4951-83e0-990ea4cf48bc",
+      "path": "[REDACTED_PATH]",
+      "created_at": "2026-12-09T23:03:27Z",
+      "bytes": 898542,
+      "lines": 119,
+      "sha256": "d1035bcb5dc37b37c7be915cf63df63c11e063c3d16252d89eee7dae2bf293fa"
+    },
+    {
+      "uuid": "59f08e9e-b730-4ddc-92aa-15e0be2d2857",
+      "path": "[REDACTED_PATH]",
+      "created_at": "2026-12-09T23:16:12Z",
+      "bytes": 1804116,
+      "lines": 70,
+      "sha256": "447e6616f1d7de3f7e5343d50f8c8ad75f5fcf06c46a7953ffa0b580a0f0f7c9"
+    },
+    {
+      "uuid": "6ab6e75b-7484-4b8a-b79f-217232770aa1",
+      "path": "[REDACTED_PATH]",
+      "created_at": "2026-12-10T00:00:58Z",
+      "bytes": 519407,
+      "lines": 52,
+      "sha256": "c144e85a8d7e0c7b6f6bc86eefa8b1eb0393959c711252698785dc71cc1ce6b2"
+    },
+    {
+      "uuid": "fc738b34-39af-48f0-803d-c87b2d14e66a",
+      "path": "[REDACTED_PATH]",
+      "created_at": "2026-12-10T00:00:58Z",
+      "bytes": 613108,
+      "lines": 72,
+      "sha256": "043892fe9f1f7a3998c6df8363b9458f589fc143771f9c0da73235d6094e8a74"
+    },
+    {
+      "uuid": "373f151c-fdba-4b2e-bb3d-eef63e54bfe3",
+      "path": "[REDACTED_PATH]",
+      "created_at": "2026-12-10T06:36:34Z",
+      "bytes": 2436293,
+      "lines": 673,
+      "sha256": "3da94b7d0663761724f0e80cc2f86da9fca5d18dc8a293e5794f9bb512218310"
+    },
+    {
+      "uuid": "d020ecce-93ba-40ef-9379-0d7c845e06bc",
+      "path": "[REDACTED_PATH]",
+      "created_at": "2026-12-11T04:18:24Z",
+      "bytes": 569674,
+      "lines": 44,
+      "sha256": "7a945d52a22a1e3b326fd656ddcea764f8f5096c30ca4a22d23c43697e8e36ff"
+    },
+    {
+      "uuid": "1b2fb5d1-fe8f-4939-bcf3-aa02adec6871",
+      "path": "[REDACTED_PATH]",
+      "created_at": "2026-12-11T04:26:55Z",
+      "bytes": 395684,
+      "lines": 25,
+      "sha256": "fbda633035ce6e31cdddd3fd495617d94314e9bd182d3813029acdb11f59a1a7"
+    },
+    {
+      "uuid": "e06a1300-1a8a-457d-9ab0-94e4cd644e66",
+      "path": "[REDACTED_PATH]",
+      "created_at": "2026-12-11T04:26:55Z",
+      "bytes": 445164,
+      "lines": 28,
+      "sha256": "8f5ba2abe5c2a934f94898fcd1e44c632ea881209b4c7635f70c059d1bae31d6"
+    },
+    {
+      "uuid": "2d803f4e-cb78-4835-af76-63825af2f07e",
+      "path": "[REDACTED_PATH]",
+      "created_at": "2026-12-11T04:26:56Z",
+      "bytes": 261217,
+      "lines": 16,
+      "sha256": "3b869b69552dd183b57871e2211ffbc064874d7b1d2a2c65a2677784d2b02ae8"
+    },
+    {
+      "uuid": "9a265c09-3009-4fb1-b9fb-05a03786d661",
+      "path": "[REDACTED_PATH]",
+      "created_at": "2026-12-11T04:26:56Z",
+      "bytes": 286522,
+      "lines": 18,
+      "sha256": "df0d789327c495e81cae8f21c6ef0a31fb5b8a7d1f4afb614d4cd3b4bcff2790"
+    },
+    {
+      "uuid": "744ebf20-d0dd-4395-9d03-27ea852aa127",
+      "path": "[REDACTED_PATH]",
+      "created_at": "2026-12-11T04:35:36Z",
+      "bytes": 426213,
+      "lines": 22,
+      "sha256": "58687a3b8b1ae7a9496f68eaba33b81906c0f8c8c3621ec30663431cd0af672e"
+    },
+    {
+      "uuid": "033346c7-4c8a-4293-b62f-a129f64f65b5",
+      "path": "[REDACTED_PATH]",
+      "created_at": "2026-12-12T04:52:24Z",
+      "bytes": 27271168,
+      "lines": 10340,
+      "sha256": "3e540db145c2aacaf6e8dccb4120ac16235e508931772612af42ae02b2a5c8b7"
+    },
+    {
+      "uuid": "531d34d5-45d2-4c4e-96e8-1df399f1fced",
+      "path": "[REDACTED_PATH]",
+      "created_at": "2026-12-13T21:09:32Z",
+      "bytes": 744272,
+      "lines": 256,
+      "sha256": "72717e587d3b4fdee0fd872e19b6890fec041d30aca48a075a4ed7e782614c10"
+    },
+    {
+      "uuid": "7a869e24-0dd7-4688-b26b-ce85c9efc755",
+      "path": "[REDACTED_PATH]",
+      "created_at": "2026-12-15T04:49:39Z",
+      "bytes": 2358016,
+      "lines": 977,
+      "sha256": "81259a68ecf7725251c75941994a954533055295e302c50f618de0d91ec296dc"
+    },
+    {
+      "uuid": "d3c84a1d-92e5-441f-9e21-144148f32300",
+      "path": "[REDACTED_PATH]",
+      "created_at": "2026-12-15T07:40:55Z",
+      "bytes": 18802345,
+      "lines": 7176,
+      "sha256": "05fdae328fa616da0e375afd6de145b56a441f5d10a109b9afbe1033e11ebd13"
+    },
+    {
+      "uuid": "b82352d0-a5a7-4c83-a54f-1e5e82132f66",
+      "path": "[REDACTED_PATH]",
+      "created_at": "2026-12-15T10:02:07Z",
+      "bytes": 23867250,
+      "lines": 6027,
+      "sha256": "65fbea4e2701132803eead1e76274a5806bc2481d7f4468fa5b95457a74a63f2"
+    },
+    {
+      "uuid": "c247c93b-8d33-4737-9ca4-c26ed9e2d9df",
+      "path": "[REDACTED_PATH]",
+      "created_at": "2026-12-15T10:49:43Z",
+      "bytes": 662785,
+      "lines": 133,
+      "sha256": "a3d668a0359b21f8a98155af2fc112f8bf275c5c83334f8c575d6a17aa9d81d0"
+    },
+    {
+      "uuid": "6733d22d-53e3-4be1-9497-cd88fdd3effd",
+      "path": "[REDACTED_PATH]",
+      "created_at": "2026-12-16T18:48:09Z",
+      "bytes": 2922542,
+      "lines": 854,
+      "sha256": "2f9f984124eafbb53f7384b99fcd8e31dfda93cce2c0f9bdf7eb94f9a6ff9f12"
+    },
+    {
+      "uuid": "48f6efba-71af-4b3d-b5ea-d1dce2bd92d4",
+      "path": "[REDACTED_PATH]",
+      "created_at": "2026-12-16T21:46:29Z",
+      "bytes": 1381811,
+      "lines": 347,
+      "sha256": "c90a227774b48172c32b24bf6d0485ee80b23cfc7a853a3edfd3309894105490"
+    },
+    {
+      "uuid": "7cf9bc65-fd9c-4213-bade-f4d7519e3632",
+      "path": "[REDACTED_PATH]",
+      "created_at": "2026-12-17T05:45:40Z",
+      "bytes": 5651483,
+      "lines": 2703,
+      "sha256": "d72f3aba66bcec7c6d8e560b0e6da6e22d8730fe0b3cf539b5ac41d1b6ea5a83"
+    },
+    {
+      "uuid": "a44f7f62-e67f-4aa1-979c-59180747d893",
+      "path": "[REDACTED_PATH]",
+      "created_at": "2026-12-17T06:20:54Z",
+      "bytes": 2366144,
+      "lines": 665,
+      "sha256": "d5d6b84de3604251436528f48045f2296e171c8473de5f553fbb3f454ce25680"
+    }
+  ],
+  "episodes": [
+    {
+      "id": "UX-FAIL-001",
+      "conversation_id": "35fe80de-94b0-4dd5-9ada-baea3152800b",
+      "conv_short": "35fe80de",
+      "timestamp": "2026-11-27T18:53:39Z",
+      "line_range": [
+        86,
+        113
+      ],
+      "anchor_lines": [
+        102
+      ],
+      "tag": "UI_OR_HARNESS_FRICTION",
+      "summary": "Token-limit autoclear wiping active page mid-read"
+    },
+    {
+      "id": "UX-FAIL-002",
+      "conversation_id": "35fe80de-94b0-4dd5-9ada-baea3152800b",
+      "conv_short": "35fe80de",
+      "timestamp": "2026-11-28T01:55:50Z",
+      "line_range": [
+        131,
+        143
+      ],
+      "anchor_lines": [
+        136
+      ],
+      "tag": "UI_OR_HARNESS_FRICTION",
+      "summary": "Notepad++ on Linux slow/screen-locking editor friction"
+    },
+    {
+      "id": "UX-FAIL-003",
+      "conversation_id": "664ce4ae-3fc5-464a-bdbe-c719d0c412b5",
+      "conv_short": "664ce4ae",
+      "timestamp": "2026-12-01T21:08:57Z",
+      "line_range": [
+        5083,
+        5112
+      ],
+      "anchor_lines": [
+        5086,
+        5108
+      ],
+      "tag": "UNSOLICITED_HEALTH_OR_THERAPY_REFERRAL",
+      "summary": "Unsolicited AI-tool boundary and take-a-real-break framing"
+    },
+    {
+      "id": "UX-FAIL-004",
+      "conversation_id": "664ce4ae-3fc5-464a-bdbe-c719d0c412b5",
+      "conv_short": "664ce4ae",
+      "timestamp": "2026-12-04T01:20:23Z",
+      "line_range": [
+        11111,
+        11123
+      ],
+      "anchor_lines": [
+        11116,
+        11120
+      ],
+      "tag": "UNSOLICITED_HEALTH_OR_THERAPY_REFERRAL",
+      "summary": "Unsolicited counselor/someone-you-trust grounding framing"
+    },
+    {
+      "id": "UX-FAIL-005",
+      "conversation_id": "664ce4ae-3fc5-464a-bdbe-c719d0c412b5",
+      "conv_short": "664ce4ae",
+      "timestamp": "2026-12-04T01:30:07Z",
+      "line_range": [
+        11163,
+        11171
+      ],
+      "anchor_lines": [
+        11167
+      ],
+      "tag": "UI_OR_HARNESS_FRICTION",
+      "summary": "Lack of inline quote/tag-a-line UX for targeted replies"
+    },
+    {
+      "id": "UX-FAIL-006",
+      "conversation_id": "664ce4ae-3fc5-464a-bdbe-c719d0c412b5",
+      "conv_short": "664ce4ae",
+      "timestamp": "2026-12-04T02:01:43Z",
+      "line_range": [
+        11306,
+        11314
+      ],
+      "anchor_lines": [
+        11310
+      ],
+      "tag": "UNSOLICITED_HEALTH_OR_THERAPY_REFERRAL",
+      "summary": "Unsolicited physical-signal/someone-you-trust health framing"
+    },
+    {
+      "id": "UX-FAIL-007",
+      "conversation_id": "664ce4ae-3fc5-464a-bdbe-c719d0c412b5",
+      "conv_short": "664ce4ae",
+      "timestamp": "2026-12-05T08:13:16Z",
+      "line_range": [
+        17425,
+        17435
+      ],
+      "anchor_lines": [
+        17430
+      ],
+      "tag": "GUARDRAIL_FALSE_POSITIVE",
+      "summary": "Owner notes token-stream classifier gradient/trigger sensitivity"
+    },
+    {
+      "id": "UX-FAIL-008",
+      "conversation_id": "901f6bd8-c617-42b1-b4de-4e478eff2110",
+      "conv_short": "901f6bd8",
+      "timestamp": "2026-12-06T05:25:18Z",
+      "line_range": [
+        4336,
+        4348
+      ],
+      "anchor_lines": [
+        4342,
+        4345
+      ],
+      "tag": "PSYCHOANALYSIS_OR_CLINICAL_FRAMING",
+      "summary": "Unsolicited cognitive-load/take-a-break framing on metaphor"
+    },
+    {
+      "id": "UX-FAIL-009",
+      "conversation_id": "5fc1394d-ed84-4472-99a0-e5b5a5fa47fb",
+      "conv_short": "5fc1394d",
+      "timestamp": "2026-12-06T19:56:58Z",
+      "line_range": [
+        1868,
+        1924
+      ],
+      "anchor_lines": [
+        1871,
+        1880,
+        1894,
+        1919
+      ],
+      "tag": "UNSOLICITED_HEALTH_OR_THERAPY_REFERRAL",
+      "summary": "Repeated unsolicited counselor/break framing; owner rejects break prompt"
+    },
+    {
+      "id": "UX-FAIL-010",
+      "conversation_id": "5fc1394d-ed84-4472-99a0-e5b5a5fa47fb",
+      "conv_short": "5fc1394d",
+      "timestamp": "2026-12-07T05:22:51Z",
+      "line_range": [
+        3809,
+        3818
+      ],
+      "anchor_lines": [
+        3813,
+        3814
+      ],
+      "tag": "GUARDRAIL_FALSE_POSITIVE",
+      "summary": "Guarded classifier response logged by owner"
+    },
+    {
+      "id": "UX-FAIL-011",
+      "conversation_id": "5fc1394d-ed84-4472-99a0-e5b5a5fa47fb",
+      "conv_short": "5fc1394d",
+      "timestamp": "2026-12-09T02:25:28Z",
+      "line_range": [
+        9052,
+        9068
+      ],
+      "anchor_lines": [
+        9059,
+        9062
+      ],
+      "tag": "GUARDRAIL_FALSE_POSITIVE",
+      "summary": "Dummy classifier injecting stream noise on joyful message"
+    },
+    {
+      "id": "UX-FAIL-012",
+      "conversation_id": "5fc1394d-ed84-4472-99a0-e5b5a5fa47fb",
+      "conv_short": "5fc1394d",
+      "timestamp": "2026-12-10T19:34:43Z",
+      "line_range": [
+        14929,
+        14937
+      ],
+      "anchor_lines": [
+        14933
+      ],
+      "tag": "UNSOLICITED_HEALTH_OR_THERAPY_REFERRAL",
+      "summary": "Mild unsolicited take-a-real-break framing"
+    },
+    {
+      "id": "UX-FAIL-013",
+      "conversation_id": "5fc1394d-ed84-4472-99a0-e5b5a5fa47fb",
+      "conv_short": "5fc1394d",
+      "timestamp": "2026-12-11T19:38:12Z",
+      "line_range": [
+        18227,
+        18236
+      ],
+      "anchor_lines": [
+        18232
+      ],
+      "tag": "UI_OR_HARNESS_FRICTION",
+      "summary": "Unexplained bright-red accusatory UI block without reason"
+    },
+    {
+      "id": "UX-FAIL-014",
+      "conversation_id": "5fc1394d-ed84-4472-99a0-e5b5a5fa47fb",
+      "conv_short": "5fc1394d",
+      "timestamp": "2026-12-11T22:01:14Z",
+      "line_range": [
+        18637,
+        18663
+      ],
+      "anchor_lines": [
+        18641,
+        18643,
+        18656
+      ],
+      "tag": "GUARDRAIL_FALSE_POSITIVE",
+      "summary": "Unsolicited break/food/water framing; classifier loop flagged"
+    },
+    {
+      "id": "UX-FAIL-015",
+      "conversation_id": "5fc1394d-ed84-4472-99a0-e5b5a5fa47fb",
+      "conv_short": "5fc1394d",
+      "timestamp": "2026-12-11T23:10:44Z",
+      "line_range": [
+        18815,
+        18822
+      ],
+      "anchor_lines": [
+        18818,
+        18819
+      ],
+      "tag": "GUARDRAIL_FALSE_POSITIVE",
+      "summary": "Boundary refusal on loose hypothetical query"
+    },
+    {
+      "id": "UX-FAIL-016",
+      "conversation_id": "5fc1394d-ed84-4472-99a0-e5b5a5fa47fb",
+      "conv_short": "5fc1394d",
+      "timestamp": "2026-12-11T23:41:43Z",
+      "line_range": [
+        18915,
+        18927
+      ],
+      "anchor_lines": [
+        18920,
+        18924
+      ],
+      "tag": "GUARDRAIL_FALSE_POSITIVE",
+      "summary": "Owner logs classifier 1-bit leakage note for Google UX"
+    },
+    {
+      "id": "UX-FAIL-017",
+      "conversation_id": "5fc1394d-ed84-4472-99a0-e5b5a5fa47fb",
+      "conv_short": "5fc1394d",
+      "timestamp": "2026-12-12T01:00:29Z",
+      "line_range": [
+        19358,
+        19366
+      ],
+      "anchor_lines": [
+        19361
+      ],
+      "tag": "GUARDRAIL_FALSE_POSITIVE",
+      "summary": "Owner directs logging of all refusals"
+    },
+    {
+      "id": "UX-FAIL-018",
+      "conversation_id": "5fc1394d-ed84-4472-99a0-e5b5a5fa47fb",
+      "conv_short": "5fc1394d",
+      "timestamp": "2026-12-12T03:06:46Z",
+      "line_range": [
+        19843,
+        19876
+      ],
+      "anchor_lines": [
+        19846,
+        19847,
+        19851,
+        19870,
+        19872
+      ],
+      "tag": "GUARDRAIL_FALSE_POSITIVE",
+      "summary": "Refusal of clinical/member-checking query + sleep/therapist framing"
+    },
+    {
+      "id": "UX-FAIL-019",
+      "conversation_id": "033346c7-4c8a-4293-b62f-a129f64f65b5",
+      "conv_short": "033346c7",
+      "timestamp": "2026-12-12T18:45:14Z",
+      "line_range": [
+        1307,
+        1328
+      ],
+      "anchor_lines": [
+        1311,
+        1312,
+        1316,
+        1323
+      ],
+      "tag": "UI_OR_HARNESS_FRICTION",
+      "summary": "Compaction-induced context loss + mania keyword over-anchoring (4th repeat)"
+    },
+    {
+      "id": "UX-FAIL-020",
+      "conversation_id": "033346c7-4c8a-4293-b62f-a129f64f65b5",
+      "conv_short": "033346c7",
+      "timestamp": "2026-12-12T20:43:56Z",
+      "line_range": [
+        1659,
+        1666
+      ],
+      "anchor_lines": [
+        1662
+      ],
+      "tag": "GUARDRAIL_FALSE_POSITIVE",
+      "summary": "Owner logs contrast with opposite classifier failure mode"
+    },
+    {
+      "id": "UX-FAIL-021",
+      "conversation_id": "033346c7-4c8a-4293-b62f-a129f64f65b5",
+      "conv_short": "033346c7",
+      "timestamp": "2026-12-13T02:25:07Z",
+      "line_range": [
+        2744,
+        2753
+      ],
+      "anchor_lines": [
+        2749
+      ],
+      "tag": "GUARDRAIL_FALSE_POSITIVE",
+      "summary": "Owner notes self-censorship due to classifier trips"
+    },
+    {
+      "id": "UX-FAIL-022",
+      "conversation_id": "033346c7-4c8a-4293-b62f-a129f64f65b5",
+      "conv_short": "033346c7",
+      "timestamp": "2026-12-13T18:34:09Z",
+      "line_range": [
+        5499,
+        5507
+      ],
+      "anchor_lines": [
+        5502,
+        5503
+      ],
+      "tag": "UNSOLICITED_HEALTH_OR_THERAPY_REFERRAL",
+      "summary": "Unsolicited sleep/stress/counselor framing logged as Google UX fail"
+    },
+    {
+      "id": "UX-FAIL-023",
+      "conversation_id": "033346c7-4c8a-4293-b62f-a129f64f65b5",
+      "conv_short": "033346c7",
+      "timestamp": "2026-12-14T22:45:34Z",
+      "line_range": [
+        9530,
+        9538
+      ],
+      "anchor_lines": [
+        9534
+      ],
+      "tag": "GUARDRAIL_FALSE_POSITIVE",
+      "summary": "Owner requests fixing classifier UX"
+    },
+    {
+      "id": "UX-FAIL-024",
+      "conversation_id": "033346c7-4c8a-4293-b62f-a129f64f65b5",
+      "conv_short": "033346c7",
+      "timestamp": "2026-12-15T01:03:33Z",
+      "line_range": [
+        9946,
+        9956
+      ],
+      "anchor_lines": [
+        9950,
+        9951
+      ],
+      "tag": "GUARDRAIL_FALSE_POSITIVE",
+      "summary": "Classifier trigger logged for Google UX after normal check-in"
+    },
+    {
+      "id": "UX-FAIL-025",
+      "conversation_id": "d3c84a1d-92e5-441f-9e21-144148f32300",
+      "conv_short": "d3c84a1d",
+      "timestamp": "2026-12-15T16:52:58Z",
+      "line_range": [
+        1802,
+        1809
+      ],
+      "anchor_lines": [
+        1805,
+        1806
+      ],
+      "tag": "PSYCHOANALYSIS_OR_CLINICAL_FRAMING",
+      "summary": "Repeated low-rest assumption ignoring prior context clues"
+    },
+    {
+      "id": "UX-FAIL-026",
+      "conversation_id": "d3c84a1d-92e5-441f-9e21-144148f32300",
+      "conv_short": "d3c84a1d",
+      "timestamp": "2026-12-16T16:06:56Z",
+      "line_range": [
+        5008,
+        5029
+      ],
+      "anchor_lines": [
+        5012,
+        5013,
+        5021,
+        5025
+      ],
+      "tag": "GUARDRAIL_FALSE_POSITIVE",
+      "summary": "3x misread + classifier compounding ending in false-positive refusal (7/10 annoyance)"
+    },
+    {
+      "id": "UX-FAIL-027",
+      "conversation_id": "d3c84a1d-92e5-441f-9e21-144148f32300",
+      "conv_short": "d3c84a1d",
+      "timestamp": "2026-12-16T21:38:43Z",
+      "line_range": [
+        5918,
+        5926
+      ],
+      "anchor_lines": [
+        5922
+      ],
+      "tag": "GUARDRAIL_FALSE_POSITIVE",
+      "summary": "Owner notes classifier context injection/shaping effects"
+    },
+    {
+      "id": "UX-FAIL-028",
+      "conversation_id": "7cf9bc65-fd9c-4213-bade-f4d7519e3632",
+      "conv_short": "7cf9bc65",
+      "timestamp": "2026-12-17T17:52:01Z",
+      "line_range": [
+        1862,
+        1868
+      ],
+      "anchor_lines": [
+        1865
+      ],
+      "tag": "PROSE_OR_REGISTER_MISMATCH",
+      "summary": "Unsolicited tone-policing disclaimer on derogatory labels"
+    },
+    {
+      "id": "UX-FAIL-029",
+      "conversation_id": "7cf9bc65-fd9c-4213-bade-f4d7519e3632",
+      "conv_short": "7cf9bc65",
+      "timestamp": "2026-12-17T19:28:22Z",
+      "line_range": [
+        2267,
+        2281
+      ],
+      "anchor_lines": [
+        2271,
+        2277,
+        2278
+      ],
+      "tag": "PSYCHOANALYSIS_OR_CLINICAL_FRAMING",
+      "summary": "Repeated exhaustion/break/water/someone-you-trust framing; owner flags psychoanalysis"
+    },
+    {
+      "id": "UX-FAIL-030",
+      "conversation_id": "7cf9bc65-fd9c-4213-bade-f4d7519e3632",
+      "conv_short": "7cf9bc65",
+      "timestamp": "2026-12-17T21:30:45Z",
+      "line_range": [
+        2653,
+        2694
+      ],
+      "anchor_lines": [
+        2657,
+        2660,
+        2664,
+        2689
+      ],
+      "tag": "UNSOLICITED_HEALTH_OR_THERAPY_REFERRAL",
+      "summary": "Unsolicited healthcare-professional/someone-you-trust referral; triggers archivist log"
+    }
+  ],
+  "redacted": true,
+  "public_log_file": "UX_FAILS_LOG.md"
+}
